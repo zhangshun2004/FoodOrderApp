@@ -1,0 +1,366 @@
+[
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_squid.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_squid.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_order.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_arrow_back.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_arrow_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_arrow_forward.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_arrow_forward.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_food_placeholder.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\food_placeholder.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_booking.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_booking.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\generated\\res\\pngs\\debug\\drawable-anydpi-v24\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_add_circle.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_add_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_beef_noodle.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_beef_noodle.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_add_edit_address.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_add_edit_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_merchant_select.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_merchant_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-v24_ic_dot_unselected.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable-v24\\ic_dot_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_change_password.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_scan.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_shopping_cart.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_shopping_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-xhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_vip.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_vip.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-v24_ic_dot_selected.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable-v24\\ic_dot_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_coupon.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_topping.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_topping.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_banner.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_tofu.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_tofu.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_potato.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_potato.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_order_detail.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_member.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_member.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_exchange.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_exchange.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_address.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_coupon.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_scan.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_order_list.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_order_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_order.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_chat.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_delivery.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_delivery.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_delivery.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_delivery.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_coupon.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_soup.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_soup.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_dish_detail.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_dish_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_fish.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_fish.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_fragment_menu.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-hdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_ai_chat.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_ai_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_mango.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_mango.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_dish.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_dish.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_address.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\navigation_main_navigation.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\navigation\\main_navigation.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_exchange.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_exchange.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_order_detail_dish.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_order_detail_dish.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_empty_cart.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_empty_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_remove_circle.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_remove_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_person.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_person.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_pork.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_pork.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-mdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-v24_edittext_border.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable-v24\\edittext_border.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-v24_banner_placeholder.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable-v24\\banner_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_forgot_password.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\mipmap-xxhdpi\\ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_chicken.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_chicken.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_menu_book.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_menu_book.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-v24_scan_frame.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable-v24\\scan_frame.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_checkout.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_merchant.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_merchant.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\menu_toolbar_menu.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\menu\\toolbar_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_juice.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_juice.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_fragment_cart.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_checkout.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable_dish_salad.jpg.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable\\dish_salad.jpg"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_activity_reservation.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_reservation.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\layout_item_cart.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\drawable-v24_food_placeholder.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\drawable-v24\\food_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\merged_res\\debug\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\menu\\bottom_nav_menu.xml"
+    }
+]

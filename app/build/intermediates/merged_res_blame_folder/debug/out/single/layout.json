@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_ai_chat.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_ai_chat.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_delivery.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_delivery.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_topping.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_topping.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_coupon.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_register.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_main.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_coupon.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_coupon.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_order.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_order.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_checkout.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_member.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_member.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_merchant_select.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_merchant_select.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_dish.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_dish.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_address.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_order_list.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_order_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_exchange.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_exchange.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\fragment_cart.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_address.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_forgot_password.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_forgot_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_scan.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_scan.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_cart.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_cart.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_dish_detail.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_dish_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\fragment_menu.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\fragment_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_reservation.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_reservation.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_exchange.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_exchange.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_change_password.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_change_password.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_order_detail_dish.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_order_detail_dish.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_banner.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_banner.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_order_detail.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_order_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_merchant.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_merchant.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_checkout.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_checkout.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_add_edit_address.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_add_edit_address.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\activity_login.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\build\\intermediates\\incremental\\mergeDebugResources\\stripped.dir\\layout\\item_chat.xml",
+        "source": "C:\\Users\\zhang\\AndroidStudioProjects\\FoodOrderApp\\app\\src\\main\\res\\layout\\item_chat.xml"
+    }
+]

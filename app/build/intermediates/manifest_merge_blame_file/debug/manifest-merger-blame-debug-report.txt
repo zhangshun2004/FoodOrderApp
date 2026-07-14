@@ -1,0 +1,398 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.foodorder"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="33" />
+9-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:5:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:6:5-79
+12-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:6:22-76
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:7:5-65
+13-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:7:22-62
+14    <uses-permission android:name="android.permission.VIBRATE" />
+14-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:8:5-66
+14-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:8:22-63
+15    <uses-permission android:name="android.permission.INTERNET" />
+15-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:5:5-67
+15-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:5:22-64
+16
+17    <uses-feature
+17-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:10:5-12:36
+18        android:name="android.hardware.camera"
+18-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:11:9-47
+19        android:required="false" />
+19-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:12:9-33
+20
+21    <permission
+21-->[androidx.core:core:1.9.0] C:\Users\zhang\.gradle\caches\transforms-3\28bb231777f87b71c5b894d02eb762e6\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.example.foodorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.9.0] C:\Users\zhang\.gradle\caches\transforms-3\28bb231777f87b71c5b894d02eb762e6\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.9.0] C:\Users\zhang\.gradle\caches\transforms-3\28bb231777f87b71c5b894d02eb762e6\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.example.foodorder.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.9.0] C:\Users\zhang\.gradle\caches\transforms-3\28bb231777f87b71c5b894d02eb762e6\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.9.0] C:\Users\zhang\.gradle\caches\transforms-3\28bb231777f87b71c5b894d02eb762e6\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+26
+27    <uses-feature
+27-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+28        android:name="android.hardware.camera.front"
+28-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+29        android:required="false" /> <!-- TODO replace above two with next line after Android 4.2 -->
+29-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+30    <!-- <uses-feature android:name="android.hardware.camera.any"/> -->
+31    <uses-feature
+31-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+32        android:name="android.hardware.camera.autofocus"
+32-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:34:9-57
+33        android:required="false" />
+33-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:35:9-33
+34    <uses-feature
+34-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+35        android:name="android.hardware.camera.flash"
+35-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+36        android:required="false" />
+36-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+37    <uses-feature
+37-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+38        android:name="android.hardware.screen.landscape"
+38-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+39        android:required="false" />
+39-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+40    <uses-feature
+40-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+41        android:name="android.hardware.wifi"
+41-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+42        android:required="false" />
+42-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+43
+44    <application
+44-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:14:5-128:19
+45        android:allowBackup="true"
+45-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:15:9-35
+46        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+46-->[androidx.core:core:1.9.0] C:\Users\zhang\.gradle\caches\transforms-3\28bb231777f87b71c5b894d02eb762e6\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+47        android:debuggable="true"
+48        android:icon="@mipmap/ic_launcher"
+48-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:16:9-43
+49        android:label="@string/app_name"
+49-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:17:9-41
+50        android:roundIcon="@mipmap/ic_launcher_round"
+50-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:18:9-54
+51        android:supportsRtl="true"
+51-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:19:9-35
+52        android:testOnly="true"
+53        android:theme="@style/Theme.FoodOrderApp" >
+53-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:20:9-50
+54
+55        <!-- 主 Activity -->
+56        <activity
+56-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:23:9-31:20
+57            android:name="com.example.foodorder.ui.activity.MainActivity"
+57-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:24:13-53
+58            android:exported="true"
+58-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:25:13-36
+59            android:screenOrientation="portrait" >
+59-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:26:13-49
+60            <intent-filter>
+60-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:27:13-30:29
+61                <action android:name="android.intent.action.MAIN" />
+61-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:28:17-69
+61-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:28:25-66
+62
+63                <category android:name="android.intent.category.LAUNCHER" />
+63-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:29:17-77
+63-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:29:27-74
+64            </intent-filter>
+65        </activity>
+66        <!-- 登录 -->
+67        <activity
+67-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:33:9-37:57
+68            android:name="com.example.foodorder.ui.activity.LoginActivity"
+68-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:34:13-54
+69            android:exported="true"
+69-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:35:13-36
+70            android:screenOrientation="portrait"
+70-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:36:13-49
+71            android:theme="@style/Theme.FoodOrderApp" />
+71-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:37:13-54
+72
+73        <!-- 注册 -->
+74        <activity
+74-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:40:9-44:57
+75            android:name="com.example.foodorder.ui.activity.RegisterActivity"
+75-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:41:13-57
+76            android:exported="false"
+76-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:42:13-37
+77            android:screenOrientation="portrait"
+77-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:43:13-49
+78            android:theme="@style/Theme.FoodOrderApp" />
+78-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:44:13-54
+79
+80        <!-- 找回密码 -->
+81        <activity
+81-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:47:9-51:57
+82            android:name="com.example.foodorder.ui.activity.ForgotPasswordActivity"
+82-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:48:13-63
+83            android:exported="false"
+83-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:49:13-37
+84            android:screenOrientation="portrait"
+84-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:50:13-49
+85            android:theme="@style/Theme.FoodOrderApp" />
+85-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:51:13-54
+86        <!-- 扫码 Activity -->
+87        <activity
+87-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:53:9-57:66
+88            android:name="com.example.foodorder.ui.activity.ScanActivity"
+88-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:54:13-53
+89            android:exported="false"
+89-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:55:13-37
+90            android:screenOrientation="portrait"
+90-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:56:13-49
+91            android:theme="@style/Theme.AppCompat.NoActionBar" />
+91-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:57:13-63
+92
+93        <!-- 预约排队 -->
+94        <activity
+94-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:60:9-63:52
+95            android:name="com.example.foodorder.ui.activity.ReservationActivity"
+95-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:61:13-60
+96            android:exported="false"
+96-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:62:13-37
+97            android:screenOrientation="portrait" />
+97-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:63:13-49
+98        <activity
+98-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:64:9-67:52
+99            android:name="com.example.foodorder.ui.activity.MerchantSelectActivity"
+99-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:65:13-63
+100            android:exported="false"
+100-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:66:13-37
+101            android:screenOrientation="portrait" />
+101-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:67:13-49
+102        <!-- 外卖配送 -->
+103        <activity
+103-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:69:9-72:52
+104            android:name="com.example.foodorder.ui.activity.DeliveryActivity"
+104-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:70:13-57
+105            android:exported="false"
+105-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:71:13-37
+106            android:screenOrientation="portrait" />
+106-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:72:13-49
+107
+108        <!-- 会员中心 -->
+109        <activity
+109-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:75:9-78:52
+110            android:name="com.example.foodorder.ui.activity.MemberActivity"
+110-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:76:13-55
+111            android:exported="false"
+111-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:77:13-37
+112            android:screenOrientation="portrait" />
+112-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:78:13-49
+113        <activity
+113-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:79:9-82:52
+114            android:name="com.example.foodorder.ui.activity.ExchangeActivity"
+114-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:80:13-57
+115            android:exported="false"
+115-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:81:13-37
+116            android:screenOrientation="portrait" />
+116-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:82:13-49
+117        <!-- 我的订单 -->
+118        <activity
+118-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:84:9-87:52
+119            android:name="com.example.foodorder.ui.activity.OrderListActivity"
+119-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:85:13-58
+120            android:exported="false"
+120-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:86:13-37
+121            android:screenOrientation="portrait" />
+121-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:87:13-49
+122        <activity
+122-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:88:9-91:52
+123            android:name="com.example.foodorder.ui.activity.DishDetailActivity"
+123-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:89:13-59
+124            android:exported="false"
+124-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:90:13-37
+125            android:screenOrientation="portrait" />
+125-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:91:13-49
+126        <activity
+126-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:92:9-95:52
+127            android:name="com.example.foodorder.ui.activity.OrderDetailActivity"
+127-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:93:13-60
+128            android:exported="false"
+128-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:94:13-37
+129            android:screenOrientation="portrait" />
+129-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:95:13-49
+130        <activity
+130-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:96:9-99:52
+131            android:name="com.example.foodorder.ui.activity.AiChatActivity"
+131-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:97:13-55
+132            android:exported="false"
+132-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:98:13-37
+133            android:screenOrientation="portrait" />
+133-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:99:13-49
+134        <!-- 地址管理 -->
+135        <activity
+135-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:101:9-104:52
+136            android:name="com.example.foodorder.ui.activity.AddressActivity"
+136-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:102:13-56
+137            android:exported="false"
+137-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:103:13-37
+138            android:screenOrientation="portrait" />
+138-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:104:13-49
+139        <activity
+139-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:106:9-109:52
+140            android:name="com.example.foodorder.ui.activity.AddEditAddressActivity"
+140-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:107:13-63
+141            android:exported="false"
+141-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:108:13-37
+142            android:screenOrientation="portrait" />
+142-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:109:13-49
+143        <!-- 优惠券 -->
+144        <activity
+144-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:111:9-114:52
+145            android:name="com.example.foodorder.ui.activity.CouponActivity"
+145-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:112:13-55
+146            android:exported="false"
+146-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:113:13-37
+147            android:screenOrientation="portrait" />
+147-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:114:13-49
+148        <activity
+148-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:115:9-118:52
+149            android:name="com.example.foodorder.ui.activity.CheckoutActivity"
+149-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:116:13-57
+150            android:exported="false"
+150-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:117:13-37
+151            android:screenOrientation="portrait" />
+151-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:118:13-49
+152        <!-- 设置 -->
+153        <activity
+153-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:120:9-123:52
+154            android:name="com.example.foodorder.ui.activity.SettingsActivity"
+154-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:121:13-57
+155            android:exported="false"
+155-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:122:13-37
+156            android:screenOrientation="portrait" />
+156-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:123:13-49
+157        <activity
+157-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:124:9-127:52
+158            android:name="com.example.foodorder.ui.activity.ChangePasswordActivity"
+158-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:125:13-63
+159            android:exported="false"
+159-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:126:13-37
+160            android:screenOrientation="portrait" />
+160-->C:\Users\zhang\AndroidStudioProjects\FoodOrderApp\app\src\main\AndroidManifest.xml:127:13-49
+161
+162        <provider
+162-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+163            android:name="androidx.startup.InitializationProvider"
+163-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+164            android:authorities="com.example.foodorder.androidx-startup"
+164-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+165            android:exported="false" >
+165-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+166            <meta-data
+166-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+167                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+167-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+168                android:value="androidx.startup" />
+168-->[androidx.emoji2:emoji2:1.2.0] C:\Users\zhang\.gradle\caches\transforms-3\63063d7fb57c21344d0197f697d97465\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+169            <meta-data
+169-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\zhang\.gradle\caches\transforms-3\7a206e670c37e6b237358db1fcfcead5\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+170                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+170-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\zhang\.gradle\caches\transforms-3\7a206e670c37e6b237358db1fcfcead5\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+171                android:value="androidx.startup" />
+171-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\zhang\.gradle\caches\transforms-3\7a206e670c37e6b237358db1fcfcead5\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+172            <meta-data
+172-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+173                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+173-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+174                android:value="androidx.startup" />
+174-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+175        </provider>
+176
+177        <uses-library
+177-->[androidx.window:window:1.0.0] C:\Users\zhang\.gradle\caches\transforms-3\5398fc8cdad48d5f65c2464459cf81f2\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+178            android:name="androidx.window.extensions"
+178-->[androidx.window:window:1.0.0] C:\Users\zhang\.gradle\caches\transforms-3\5398fc8cdad48d5f65c2464459cf81f2\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+179            android:required="false" />
+179-->[androidx.window:window:1.0.0] C:\Users\zhang\.gradle\caches\transforms-3\5398fc8cdad48d5f65c2464459cf81f2\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+180        <uses-library
+180-->[androidx.window:window:1.0.0] C:\Users\zhang\.gradle\caches\transforms-3\5398fc8cdad48d5f65c2464459cf81f2\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+181            android:name="androidx.window.sidecar"
+181-->[androidx.window:window:1.0.0] C:\Users\zhang\.gradle\caches\transforms-3\5398fc8cdad48d5f65c2464459cf81f2\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+182            android:required="false" />
+182-->[androidx.window:window:1.0.0] C:\Users\zhang\.gradle\caches\transforms-3\5398fc8cdad48d5f65c2464459cf81f2\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+183
+184        <service
+184-->[androidx.room:room-runtime:2.5.2] C:\Users\zhang\.gradle\caches\transforms-3\8d610a8ec688fade2703f9e5ed821c0d\transformed\room-runtime-2.5.2\AndroidManifest.xml:24:9-28:63
+185            android:name="androidx.room.MultiInstanceInvalidationService"
+185-->[androidx.room:room-runtime:2.5.2] C:\Users\zhang\.gradle\caches\transforms-3\8d610a8ec688fade2703f9e5ed821c0d\transformed\room-runtime-2.5.2\AndroidManifest.xml:25:13-74
+186            android:directBootAware="true"
+186-->[androidx.room:room-runtime:2.5.2] C:\Users\zhang\.gradle\caches\transforms-3\8d610a8ec688fade2703f9e5ed821c0d\transformed\room-runtime-2.5.2\AndroidManifest.xml:26:13-43
+187            android:exported="false" />
+187-->[androidx.room:room-runtime:2.5.2] C:\Users\zhang\.gradle\caches\transforms-3\8d610a8ec688fade2703f9e5ed821c0d\transformed\room-runtime-2.5.2\AndroidManifest.xml:27:13-37
+188
+189        <activity
+189-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+190            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+190-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+191            android:clearTaskOnLaunch="true"
+191-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+192            android:screenOrientation="sensorLandscape"
+192-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+193            android:stateNotNeeded="true"
+193-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+194            android:theme="@style/zxing_CaptureTheme"
+194-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+195            android:windowSoftInputMode="stateAlwaysHidden" />
+195-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\zhang\.gradle\caches\transforms-3\4bb04e1af7756821c9a014188259027d\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+196
+197        <receiver
+197-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+198            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+198-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+199            android:directBootAware="false"
+199-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+200            android:enabled="true"
+200-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+201            android:exported="true"
+201-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+202            android:permission="android.permission.DUMP" >
+202-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+203            <intent-filter>
+203-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+204                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+204-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+204-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+205            </intent-filter>
+206            <intent-filter>
+206-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+207                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+207-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+207-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+208            </intent-filter>
+209            <intent-filter>
+209-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+210                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+210-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+211            </intent-filter>
+212            <intent-filter>
+212-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+213                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+213-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+213-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\zhang\.gradle\caches\transforms-3\f606e36c5a286bdb43107e303a296cb6\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+214            </intent-filter>
+215        </receiver>
+216    </application>
+217
+218</manifest>
