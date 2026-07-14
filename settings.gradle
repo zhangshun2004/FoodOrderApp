@@ -1,0 +1,12 @@
+// settings.gradle
+// 直接替换全部内容 - 移除 FAIL_ON_PROJECT_REPOS 限制
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "FoodOrderApp"
+include ':app'

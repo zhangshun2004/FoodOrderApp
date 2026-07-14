@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_navigation"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.foodorder.ui.fragment.HomeFragment"
+        android:label="首页" />
+
+    <fragment
+        android:id="@+id/nav_menu"
+        android:name="com.example.foodorder.ui.fragment.MenuFragment"
+        android:label="点餐" />
+
+    <fragment
+        android:id="@+id/nav_cart"
+        android:name="com.example.foodorder.ui.fragment.CartFragment"
+        android:label="购物车" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.foodorder.ui.fragment.ProfileFragment"
+        android:label="我的" />
+
+</navigation>
